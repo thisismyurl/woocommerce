@@ -775,7 +775,7 @@ class WC_AJAX {
 					if ( ! $term ) {
 						wp_send_json(
 							array(
-								'error' => __( 'Term not found', 'woocommerce' )
+								'error' => __( 'Term not found', 'woocommerce' ),
 							)
 						);
 					}
